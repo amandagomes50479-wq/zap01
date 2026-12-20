@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b55">
+  <title>Consulte Débitos do Veículo | IPVA, Multas e Licenciamento</title>
+  <meta name="description" content="Consulte informações sobre débitos veiculares, IPVA, multas e licenciamento. Acesse a plataforma Zapay para verificar as opções disponíveis para seu veículo.">
+  <meta name="keywords" content="Consulte Débitos do Veículo, Consulte Seu IPVA Online, Consulta de Multas Online, Consulte Pela Placa, Consulte Débitos Veiculares, Consulte Situação do Veículo, IPVA e Multas do Veículo, Consulte Seu Licenciamento, Regularize Seus Débitos, Veja Seus Débitos Pendentes, Consulta Veicular Online, Consulte Multas e IPVA, Verifique Débitos do Veículo, Consulte Seu Veículo Agora, Informações do Seu Veículo, Consulta Rápida e Online, IPVA Multas e Licenciamento, Consulte Débitos Pela Placa, Confira a Situação do Veículo, Acesse Nossa Plataforma">
+  <meta name="robots" content="index,follow">
+  <style>
+    :root{--navy:#102b55;--blue:#1769e0;--cyan:#eaf4ff;--ink:#17243a;--muted:#5e6b7e;--line:#e4eaf2;--bg:#f7f9fc;--white:#fff;--green:#12a875}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+    a{color:inherit} .wrap{width:min(1120px,92%);margin:auto}
+    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{font-size:1.35rem;font-weight:800;color:var(--navy);text-decoration:none;letter-spacing:-.5px}.brand span{color:var(--blue)}
+    nav{display:flex;gap:22px;align-items:center}nav a{text-decoration:none;color:#34445c;font-size:.94rem;font-weight:600}
+    .btn{display:inline-flex;justify-content:center;align-items:center;border:0;border-radius:10px;padding:13px 21px;background:var(--blue);color:#fff;text-decoration:none;font-weight:750;cursor:pointer;box-shadow:0 8px 20px #1769e026}
+    .btn:hover{background:#0e56c2}.btn.secondary{background:#fff;color:var(--navy);border:1px solid #d5e2f2;box-shadow:none}
+    .hero{background:linear-gradient(120deg,#102b55 0%,#174b91 62%,#1769e0 100%);color:#fff;padding:78px 0 72px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:45px}
+    .eyebrow{display:inline-block;background:#ffffff1c;border:1px solid #ffffff40;padding:6px 12px;border-radius:99px;font-size:.82rem;font-weight:700;letter-spacing:.2px}
+    h1{font-size:clamp(2.25rem,5vw,3.8rem);line-height:1.08;letter-spacing:-1.8px;margin:20px 0}
+    .hero p{font-size:1.12rem;color:#e1edff;max-width:620px;margin:0 0 27px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero .btn{background:#fff;color:var(--navy);box-shadow:none}.hero .btn.secondary{background:transparent;color:#fff;border-color:#ffffff75}
+    .hero-card{background:#fff;color:var(--ink);border-radius:20px;padding:27px;box-shadow:0 22px 55px #061a3a55}
+    .hero-card h2{font-size:1.2rem;margin:0 0 8px;color:var(--navy)}.hero-card p{font-size:.93rem;color:var(--muted);margin:0 0 18px}
+    .service-list{display:grid;gap:12px}.service{display:flex;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:12px;font-weight:650}
+    .check{width:28px;height:28px;display:grid;place-items:center;background:#e7f8f1;color:var(--green);border-radius:8px;flex:none;font-weight:900}
+    section{padding:66px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 35px}.section-head h2{font-size:clamp(1.7rem,3vw,2.35rem);color:var(--navy);line-height:1.2;margin:0 0 12px}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:16px;padding:23px;background:#fff}.card .symbol{width:44px;height:44px;border-radius:12px;background:var(--cyan);display:grid;place-items:center;color:var(--blue);font-size:1.25rem;font-weight:800}.card h3{margin:15px 0 7px;color:var(--navy);font-size:1.08rem}.card p{margin:0;color:var(--muted);font-size:.94rem}
+    .steps{background:var(--bg)}.step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px}.num{font-weight:850;color:var(--blue);font-size:1.7rem}.step h3{margin:4px 0 7px;color:var(--navy)}.step p{margin:0;color:var(--muted);font-size:.94rem}
+    .cta{background:var(--cyan);text-align:center;padding:54px 22px;border-radius:20px}.cta h2{margin:0 0 10px;color:var(--navy);font-size:2rem}.cta p{color:var(--muted);margin:0 auto 22px;max-width:680px}
+    .legal{background:#fff}.legal h2{color:var(--navy);font-size:1.8rem;margin:0 0 16px}.legal h3{color:var(--navy);font-size:1.08rem;margin:25px 0 7px}.legal p,.legal li{color:#4e5d72;font-size:.94rem}.legal ul{padding-left:22px}
+    .company{background:var(--bg)}.company-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.info{background:#fff;border:1px solid var(--line);border-radius:13px;padding:18px}.info strong{display:block;color:var(--navy);font-size:.82rem;text-transform:uppercase;letter-spacing:.5px}.info span{color:#4e5d72;overflow-wrap:anywhere}
+    .notice{border-left:4px solid var(--blue);background:#f2f7ff;padding:14px 16px;border-radius:0 10px 10px 0;color:#42536b;font-size:.9rem;margin-top:22px}
+    footer{background:#0c2142;color:#dce7f7;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:25px;align-items:flex-start;flex-wrap:wrap}.foot a{color:#fff}.foot small{color:#aebed4}
+    @media(max-width:800px){nav{display:none}.hero{padding:55px 0}.hero-grid{grid-template-columns:1fr}.cards,.step-grid{grid-template-columns:1fr 1fr}.company-grid{grid-template-columns:1fr}}
+    @media(max-width:520px){.cards,.step-grid{grid-template-columns:1fr}.hero-card{padding:20px}section{padding:48px 0}.hero-actions .btn{width:100%}.foot{display:block}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#inicio" aria-label="Zapay - início">ZAP<span>AY</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#consultas">Consultas</a><a href="#como-funciona">Como funciona</a><a href="#empresa">Empresa</a><a href="#privacidade">Privacidade</a>
+    </nav>
+    <a class="btn" href="https://www.usezapay.com.br/" target="_blank" rel="noopener noreferrer">Acessar plataforma</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Informações veiculares em um só lugar</span>
+        <h1>Consulte débitos do veículo com praticidade</h1>
+        <p>Consulte informações sobre IPVA, multas e licenciamento. Acesse a plataforma Zapay para verificar as opções disponíveis para o seu veículo e conhecer as alternativas de regularização.</p>
+        <div class="hero-actions">
+          <a class="btn" href="https://www.usezapay.com.br/" target="_blank" rel="noopener noreferrer">Consultar pela plataforma</a>
+          <a class="btn secondary" href="#consultas">Ver opções de consulta</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Tipos de consulta">
+        <h2>O que você pode consultar</h2>
+        <p>Encontre informações relacionadas à situação do seu veículo.</p>
+        <div class="service-list">
+          <div class="service"><span class="check">✓</span> IPVA e débitos veiculares</div>
+          <div class="service"><span class="check">✓</span> Multas de trânsito</div>
+          <div class="service"><span class="check">✓</span> Licenciamento anual</div>
+          <div class="service"><span class="check">✓</span> Situação e pendências do veículo</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="consultas">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Consulte IPVA, multas e licenciamento</h2>
+        <p>Acesse a plataforma para conferir os serviços disponíveis e as informações vinculadas ao seu veículo.</p>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="symbol">IP</div><h3>Consulte seu IPVA online</h3><p>Consulte informações sobre o IPVA e possíveis débitos relacionados ao veículo.</p></article>
+        <article class="card"><div class="symbol">M</div><h3>Consulta de multas online</h3><p>Verifique informações sobre multas e pendências de trânsito disponíveis para consulta.</p></article>
+        <article class="card"><div class="symbol">LIC</div><h3>Consulte seu licenciamento</h3><p>Confira informações sobre o licenciamento e a regularidade documental do veículo.</p></article>
+        <article class="card"><div class="symbol">PL</div><h3>Consulte pela placa</h3><p>Acesse a plataforma e siga as instruções para informar os dados solicitados para a consulta.</p></article>
+        <article class="card"><div class="symbol">DV</div><h3>Consulte débitos veiculares</h3><p>Veja informações sobre débitos pendentes e opções de pagamento, quando disponíveis.</p></article>
+        <article class="card"><div class="symbol">✓</div><h3>Confira a situação do veículo</h3><p>Consulte informações veiculares e identifique eventuais pendências informadas pelos sistemas consultados.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="como-funciona">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Como acessar a consulta</h2>
+        <p>Use a plataforma para verificar os serviços e as condições disponíveis para seu veículo.</p>
+      </div>
+      <div class="step-grid">
+        <article class="step"><div class="num">01</div><h3>Acesse a plataforma</h3><p>Clique no botão de acesso para ir ao ambiente de atendimento da Zapay.</p></article>
+        <article class="step"><div class="num">02</div><h3>Informe os dados solicitados</h3><p>Siga as orientações apresentadas na plataforma. Confira os dados antes de prosseguir.</p></article>
+        <article class="step"><div class="num">03</div><h3>Verifique as opções</h3><p>Confira as informações retornadas e as opções de regularização eventualmente oferecidas.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>Veja seus débitos pendentes</h2>
+        <p>Consulte informações de IPVA, multas e licenciamento pela plataforma. A disponibilidade dos dados e dos serviços pode variar conforme o veículo e o órgão responsável.</p>
+        <a class="btn" href="https://www.usezapay.com.br/" target="_blank" rel="noopener noreferrer">Acesse nossa plataforma</a>
+      </div>
+      <div class="notice">Importante: esta página apresenta informações gerais e direciona o visitante à plataforma. A consulta efetiva, a confirmação de débitos, os valores, prazos e condições dependem dos dados disponíveis nos sistemas competentes e das regras aplicáveis. A Zapay não é órgão público de trânsito.</div>
+    </div>
+  </section>
+
+  <section class="company" id="empresa">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Informações da empresa</h2>
+        <p>Dados cadastrais e canais de contato informados para a organização.</p>
+      </div>
+      <div class="company-grid">
+        <div class="info"><strong>Razão social</strong><span>Zapay Servicos de Pagamentos S.A.</span></div>
+        <div class="info"><strong>Nome fantasia</strong><span>Zapay</span></div>
+        <div class="info"><strong>CNPJ</strong><span>28.593.387/0001-56</span></div>
+        <div class="info"><strong>Natureza jurídica</strong><span>Sociedade Anônima Fechada</span></div>
+        <div class="info"><strong>Data de abertura</strong><span>05/09/2017</span></div>
+        <div class="info"><strong>Situação cadastral informada</strong><span>Ativa</span></div>
+        <div class="info"><strong>Capital social informado</strong><span>R$ 967.670.730,36</span></div>
+        <div class="info"><strong>Regime tributário informado</strong><span>Lucro Real (exercício de 2024)</span></div>
+        <div class="info"><strong>E-mail</strong><span><a href="mailto:contato@usezapay.com.br">contato@usezapay.com.br</a></span></div>
+        <div class="info"><strong>Telefone</strong><span><a href="tel:+556135506619">(61) 3550-6619</a></span></div>
+        <div class="info"><strong>Endereço</strong><span>Setor SHN Quadra 1, SN, Conj. A, Bloco D, Salas 304, 305 e 306, Edifício Fusion Work, Asa Norte</span></div>
+        <div class="info"><strong>CEP e município</strong><span>70701-000 — Brasília/DF</span></div>
+      </div>
+      <p class="notice">Os dados cadastrais acima foram reproduzidos conforme as informações fornecidas para a elaboração desta página. Recomenda-se validar os dados e a autorização de uso da marca antes da publicação.</p>
+    </div>
+  </section>
+
+  <section class="legal" id="privacidade">
+    <div class="wrap">
+      <h2>Política de Privacidade</h2>
+      <p><strong>Última atualização: 20 de dezembro de 2026.</strong></p>
+      <p>Esta Política de Privacidade explica, de forma geral, como informações podem ser tratadas durante a navegação nesta página e ao acessar a plataforma Zapay. O tratamento realizado na plataforma pode estar sujeito a avisos e políticas próprios, que devem ser consultados diretamente no ambiente acessado.</p>
+
+      <h3>1. Quem é responsável</h3>
+      <p>As informações institucionais desta página identificam Zapay Servicos de Pagamentos S.A., CNPJ 28.593.387/0001-56. Para assuntos relacionados ao tratamento de dados pessoais, entre em contato pelo e-mail <a href="mailto:contato@usezapay.com.br">contato@usezapay.com.br</a>. A definição do controlador de cada operação deve ser confirmada nos avisos apresentados no serviço efetivamente utilizado.</p>
+
+      <h3>2. Dados pessoais tratados nesta página</h3>
+      <p>Esta página é informativa e não possui formulário próprio para envio de placa, CPF, dados de pagamento ou documentos. Durante a navegação, o servidor de hospedagem e ferramentas técnicas eventualmente utilizadas podem registrar dados de acesso, como endereço IP, data e hora, tipo de navegador, dispositivo e páginas acessadas, conforme a configuração do serviço de hospedagem.</p>
+
+      <h3>3. Dados fornecidos na plataforma</h3>
+      <p>Ao clicar nos links e acessar a plataforma, você poderá ser solicitado a fornecer dados necessários para a consulta ou contratação de serviços. Antes de informar qualquer dado, leia a política de privacidade e os termos apresentados na própria plataforma. Não envie dados pessoais ou financeiros por canais que não tenham sido confirmados como oficiais.</p>
+
+      <h3>4. Finalidades e bases legais</h3>
+      <p>Quando aplicável, os dados podem ser tratados para disponibilizar e proteger a navegação, responder solicitações, prevenir fraude, cumprir obrigações legais e regulatórias e executar serviços solicitados pelo titular. O tratamento deverá observar uma base legal adequada prevista na Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018), conforme a finalidade concreta.</p>
+
+      <h3>5. Compartilhamento de dados</h3>
+      <p>Esta página não solicita nem compartilha diretamente dados de consulta veicular. No uso de serviços externos ou da plataforma, poderá haver compartilhamento com fornecedores de tecnologia, instituições de pagamento, órgãos ou entidades responsáveis por informações veiculares e prestadores necessários à operação, sempre conforme a finalidade, a legislação aplicável e os avisos do serviço utilizado.</p>
+
+      <h3>6. Cookies e tecnologias semelhantes</h3>
+      <p>O ambiente de hospedagem ou ferramentas incorporadas poderão utilizar cookies ou tecnologias semelhantes para funcionamento, segurança, métricas e melhoria da experiência. Você pode gerenciar cookies nas configurações do navegador. Caso sejam utilizados cookies não essenciais, a implementação deverá oferecer os avisos e escolhas exigidos pela legislação aplicável.</p>
+
+      <h3>7. Segurança e retenção</h3>
+      <p>São recomendadas medidas técnicas e administrativas adequadas para proteger informações contra acesso não autorizado, perda, alteração ou divulgação indevida. Os dados devem ser mantidos somente pelo período necessário às finalidades do tratamento ou pelos prazos exigidos em lei.</p>
+
+      <h3>8. Direitos do titular</h3>
+      <p>Nos termos da LGPD, o titular pode solicitar, conforme aplicável, confirmação da existência de tratamento, acesso, correção, anonimização, bloqueio ou eliminação de dados, portabilidade, informações sobre compartilhamento, revogação do consentimento e revisão de decisões automatizadas. As solicitações podem ser encaminhadas ao contato informado nesta página, sujeitas à validação de identidade e às hipóteses legais de conservação.</p>
+
+      <h3>9. Links para outros sites</h3>
+      <p>Esta página pode direcionar para sites ou serviços de terceiros. Ao sair deste ambiente, passam a valer as políticas e condições do site de destino. Recomendamos verificar o endereço eletrônico e a política de privacidade antes de fornecer informações.</p>
+
+      <h3>10. Atualizações desta política</h3>
+      <p>Esta Política poderá ser atualizada para refletir alterações legais, técnicas ou operacionais. A versão vigente será indicada nesta página com sua data de atualização.</p>
+
+      <h2 style="margin-top:48px">Termos de Uso</h2>
+      <h3>1. Finalidade da página</h3>
+      <p>Esta página tem finalidade informativa e facilita o acesso à plataforma indicada. O conteúdo não substitui informações oficiais dos órgãos de trânsito, secretarias de fazenda ou demais autoridades competentes.</p>
+      <h3>2. Exatidão das informações</h3>
+      <p>Embora sejam adotados esforços para manter o conteúdo claro, informações sobre débitos, multas, IPVA, licenciamento, valores, vencimentos e disponibilidade de serviços podem mudar. A confirmação deve ser feita na plataforma e nos canais oficiais competentes.</p>
+      <h3>3. Uso adequado</h3>
+      <p>O visitante compromete-se a utilizar esta página de forma lícita, sem tentar comprometer sua segurança, interferir em seu funcionamento ou utilizar informações de terceiros sem autorização.</p>
+      <h3>4. Serviços e pagamentos</h3>
+      <p>Eventuais consultas, parcelamentos, pagamentos ou outros serviços são regidos pelas condições apresentadas no ambiente em que forem efetivamente contratados. Antes de concluir uma operação, confira valores, encargos, beneficiário, condições e comprovantes.</p>
+      <h3>5. Contato</h3>
+      <p>Para dúvidas sobre as informações institucionais desta página, utilize <a href="mailto:contato@usezapay.com.br">contato@usezapay.com.br</a> ou (61) 3550-6619.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><a class="brand" href="#inicio" style="color:#fff">ZAP<span>AY</span></a><br><small>Informações sobre IPVA, multas e licenciamento.</small></div>
+    <div><a href="#privacidade">Política de Privacidade</a> · <a href="#privacidade">Termos de Uso</a> · <a href="#empresa">Contato e empresa</a><br><small>© 2026 Zapay Servicos de Pagamentos S.A. — CNPJ 28.593.387/0001-56</small></div>
+  </div>
+</footer>
+</body>
+</html>
